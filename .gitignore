@@ -1,0 +1,19 @@
+
+# Ignore Python build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ignore virtual environments
+.venv/
+env/
+venv/
+
+# Ignore local data
+data/mtsamples.csv
+data/model.pkl
+data/demo_medical_data.csv
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
